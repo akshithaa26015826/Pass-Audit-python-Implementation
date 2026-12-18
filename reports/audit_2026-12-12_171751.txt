@@ -1,0 +1,63 @@
+===== PASSAUDIT REPORT =====
+Generated: 2026-12-12 17:17:51
+Total accounts: 7
+Non-compliant accounts: 6
+Accounts using common passwords: 0
+Strength breakdown: Medium: 3, Weak: 3, Strong: 1
+========================================
+
+Username: Alice
+Department: Hr
+Strength: Medium
+Policy compliant: False
+Policy failures:
+  - Missing number
+----------------------------------------
+Username: Bob
+Department: sales
+Strength: Medium
+Policy compliant: False
+Policy failures:
+  - Password must contain at least 8 characters
+  - Missing uppercase letter
+----------------------------------------
+Username: claire
+Department: IT
+Strength: Weak
+Policy compliant: False
+Policy failures:
+  - Password must contain at least 8 characters
+  - Missing uppercase letter
+  - Missing special character
+----------------------------------------
+Username: Nancy
+Department: sales
+Strength: Strong
+Policy compliant: True
+All password policies passed.
+----------------------------------------
+Username: Jay
+Department: Marketing
+Strength: Weak
+Policy compliant: False
+Policy failures:
+  - Missing uppercase letter
+  - Contains a sequence (e.g. 'abc' or '123')
+----------------------------------------
+Username: Quinn
+Department: IT
+Strength: Medium
+Policy compliant: False
+Policy failures:
+  - Password must contain at least 8 characters
+----------------------------------------
+Username: Tom
+Department: Sales
+Strength: Weak
+Policy compliant: False
+Policy failures:
+  - Password must contain at least 8 characters
+  - Missing uppercase letter
+  - Missing special character
+  - Contains a sequence (e.g. 'abc' or '123')
+----------------------------------------

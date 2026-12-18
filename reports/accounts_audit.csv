@@ -1,0 +1,8 @@
+username,salt,password_hash,department,strength,compliant,failures
+Alice,1aaad49d35a921f0f4bcdd15f5d69e24,559086fdbe111367eeaf232b3e4bf9e9290224c9f2a4ec6a3a11913a06c627a4,Hr,Medium,False,['Missing number']
+Bob,be9e30096634da412914c0fc917960bc,ab88c44c87c957dc1b0969a5be14696ee4bd5a8d0dcb5ac08c3a170f30cbcef9,sales,Medium,False,"['Password must contain at least 8 characters', 'Missing uppercase letter']"
+claire,c16c62222d6d0a48225ec565586d9bc5,f9b10f7a60bbd745713ba4d7bc76b03b671334b7f6b6cf0c237cbde542d99276,IT,Weak,False,"['Password must contain at least 8 characters', 'Missing uppercase letter', 'Missing special character']"
+Nancy,e7a15c4b1b11702c9026bd39da167c73,385518f890f394787e31ea14ee0732785b4d0224616e8e85b2a915e19c68544c,sales,Strong,True,[]
+Jay,5e9351139dccabc168be5f03faef4d79,2c2e4278e757280bce0947fc34e1f47e560877ecf8c2fb9aeacfd56629bda294,Marketing,Weak,False,"['Missing uppercase letter', ""Contains a sequence (e.g. 'abc' or '123')""]"
+Quinn,5d6b4d50dda52d44f5d6eb0d121baf3f,82aa2ccb6e3cb3f54d5f24292f4a5ddfd850f04c5eefd5586afa68af3cccabbb,IT,Medium,False,['Password must contain at least 8 characters']
+Tom,a1bb72f013a0c9dc60088d2de94423a0,89e3651fb75bd6502b10c518905d6c87cdd50cefc9109aeb53d2e8a13b1038ed,Sales,Weak,False,"['Password must contain at least 8 characters', 'Missing uppercase letter', 'Missing special character', ""Contains a sequence (e.g. 'abc' or '123')""]"

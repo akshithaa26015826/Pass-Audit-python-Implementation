@@ -1,0 +1,21 @@
+
+========================================
+          PASSAUDIT FINAL REPORT
+========================================
+
+Total Accounts Audited: 7
+
+Compliant Accounts: 1
+
+Non-Compliant Accounts: 6
+
+Password Strength Distribution:
+
+strength
+Medium    3
+Weak      3
+Strong    1
+
+========================================
+          END OF AUDIT REPORT
+========================================
