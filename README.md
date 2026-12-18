@@ -136,6 +136,12 @@ The tests cover hashing, password checking, storage (using a temporary folder, s
 - Per-account recommendations in the report
 - Switch to Argon2 or bcrypt
 
-## Author
+## Authors
 
-Your Name – Your Course / Institution – 2026
+Akshithaa A - 26MSDFR002
+Ashritha - 26MSDFR050
+Athira - 26MSDFR055
+Charuhasini - 26MSDFR007
+Mehek - 26MSDFR040
+Yashashwini - 26MSDFR053
+
